@@ -1,4 +1,4 @@
-<mxfile host="Electron" modified="2025-12-10T22:15:14.883Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" etag="_9DN2mx5y1PQNc_jt7fF" version="24.6.4" type="device">
+<mxfile host="Electron" modified="2025-12-13T23:03:45.795Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" etag="fJWV9pLCUb3-XDtfo3L4" version="24.6.4" type="device">
   <diagram name="Landscape" id="FKxxENG6ihJI6RVOutxT">
     <mxGraphModel dx="821" dy="1783" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -358,10 +358,16 @@
           <mxGeometry x="720" y="-770" width="80" height="100" as="geometry" />
         </mxCell>
         <mxCell id="ag-D3NQDkpwoVCNAsKYG-10" value="система коллл-центра" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="233" y="-640" width="85" height="50" as="geometry" />
+          <mxGeometry x="233" y="-710" width="85" height="120" as="geometry" />
         </mxCell>
         <mxCell id="ag-D3NQDkpwoVCNAsKYG-11" value="система&lt;div&gt;партнерского коллл-центра&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="233" y="-570" width="85" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="TiDVKcp5bDPjNlf_UUgn-1" value="SMS шлюз" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="-710" width="85" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1x7StHUScrOWZrEDleb5-1" value="SMS шлюз" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="-710" width="85" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
